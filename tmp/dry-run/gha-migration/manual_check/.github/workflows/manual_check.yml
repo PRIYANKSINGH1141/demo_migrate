@@ -17,7 +17,7 @@ jobs:
       with:
         fetch-depth: 20
         lfs: true
-    - run: echo "Building $APP_NAME..."
+    - run: echo "Building $APP_NAME...."
     - run: echo "Docker Image Build Successful" > build.txt
     - run: cat build.txt
     - uses: actions/upload-artifact@v4.1.0
